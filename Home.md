@@ -1,0 +1,7 @@
+# Le champ de la philosophie politique aux XIXème et XXème siècles
+
+Ce projet a pour but de dresser un portrait du champ de la philosophie politique aux XIXème et XXème siècles. La démarche se veut prosopographique, partant des philosophes elles/eux-mêmes et tissant des liens entre elles et eux. Une vision d'ensemble du champ, c'est-à-dire non seulement de sa structure mais aussi de ses dynamiques et ses évolutions est ainsi possible.
+
+## Phase exploratoire
+
+
