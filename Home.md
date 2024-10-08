@@ -4,4 +4,5 @@ Ce projet a pour but de dresser un portrait du champ de la philosophie politique
 
 ## Phase exploratoire
 
-
+* [Problématique et questions de recherche](https://github.com/guidepury/political_philosophers/wiki/Problématique-et-questions-de-recherche)
+* [Catalogue d'informations](https://github.com/guidepury/political_philosophers/wiki/Catalogue-d'informations)
