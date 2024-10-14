@@ -11,6 +11,7 @@
 * Lieu de décès
 * Métier du père
 * Métier de la mère
+* Nationalité(s)
 
 ### Doctrines philosophiques
 * Nom
@@ -19,6 +20,7 @@
 
 ### Lieux géographiques
 * Nom
+* Type
 * Coordonnées
 
 ### Institutions
