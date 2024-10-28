@@ -7,5 +7,5 @@ En étudiant le [champ](https://fr.wikipedia.org/wiki/Champ_(sociologie)) de la 
 Plusieurs questions méritent d'être posées : 
 * Quels sont les liens entre les origines sociales/parcours de vie et/ou géographiques des philosophes et leur doctrine ?
 * Quels liens ces dernier.ère.s entretiennent elles et ils entre elles et eux ? Qui influence qui ?
-* Quels influences internes et externes au champ opèrent sur tel.le philosophe et sa doctrine à l’instant T ?
+* Quelles influences internes et externes au champ opèrent sur tel.le philosophe et sa doctrine à l’instant T ?
 * Pourquoi y a-t-il autant peu de femmes reconnues dans le domaine ? Est-ce lié à la distinction entre privé et politique ? Pour les rares ayant réussi à s’y immiscer, quelles en sont les raisons (origines sociales etc.) ?
