@@ -23,7 +23,7 @@
 * Type
 * Coordonnées
 
-### Institutions
+### Organisations
 * Nom
 * Type
 * Lieu
@@ -35,3 +35,21 @@
 ### Activités/métiers
 * Nom
 * Type
+
+### Evénements
+* Nom
+* Type
+* Date de début
+* Date de fin
+
+## Relations entre les objets
+
+* Est né(e) dans le lieu géographique
+* Est membre de l'organisation
+* Est disciple de la personne
+* Est adepte de la doctrine
+* A écrit l'oeuvre
+* A exercé l'activité
+* A fréquenté la personne
+* S'est déroulé dans le lieu géographique
+* S'est développée dans le lieu géographique
