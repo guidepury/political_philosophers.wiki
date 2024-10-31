@@ -13,6 +13,12 @@
 * Métier de la mère
 * Nationalité(s)
 
+### Formation
+* Type
+* Lieu géographique
+* Date de début
+* Date de fin
+
 ### Doctrines philosophiques
 * Nom
 * Période d'apparition
@@ -32,9 +38,11 @@
 * Titre
 * Idées
 
-### Activités/métiers
+### Activités professionnelles
 * Nom
 * Type
+* Date de début
+* Date de fin
 
 ### Evénements
 * Nom
@@ -46,10 +54,11 @@
 
 * Est né(e) dans le lieu géographique
 * Est membre de l'organisation
-* Est disciple de la personne
+* Est liée à la personne
 * Est adepte de la doctrine
 * A écrit l'oeuvre
 * A exercé l'activité
 * A fréquenté la personne
 * S'est déroulé dans le lieu géographique
 * S'est développée dans le lieu géographique
+* A vécu l'évènement
