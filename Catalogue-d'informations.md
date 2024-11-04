@@ -13,9 +13,16 @@
 * Métier de la mère
 * Nationalité(s)
 
+### Relations personnelles
+* Date de début
+* Date de fin
+
+### Types de relations personnelles
+* Nom
+* Définition
+
 ### Formation
 * Type
-* Lieu géographique
 * Date de début
 * Date de fin
 
@@ -27,38 +34,54 @@
 ### Lieux géographiques
 * Nom
 * Type
-* Coordonnées
+* Latitude
+* Longitude
+
+### Types de lieux géographiques
+* Nom
+* Définition
 
 ### Organisations
 * Nom
 * Type
-* Lieu
+
+### Appartenance
+* Date de début
+* Date de fin
+
+### Engagement
+* Date de début
+* Date de fin
+
+### Role
+* Date de début
+* Date de fin
 
 ### Publications
 * Titre
 * Idées
 
-### Activités professionnelles
+### Événements
 * Nom
-* Type
 * Date de début
 * Date de fin
 
-### Evénements
+### Types d'événements
 * Nom
-* Type
-* Date de début
-* Date de fin
+* Définition
 
 ## Relations entre les objets
 
 * Est né(e) dans le lieu géographique
+* A étudié
 * Est membre de l'organisation
 * Est liée à la personne
 * Est adepte de la doctrine
-* A écrit l'oeuvre
+* A publié
 * A exercé l'activité
 * A fréquenté la personne
 * S'est déroulé dans le lieu géographique
+* S'est déroulé dans l'organisation
 * S'est développée dans le lieu géographique
 * A vécu l'évènement
+* A le type
