@@ -67,4 +67,67 @@ Date de début, date de fin.
 ### Relations
 La classe membership marque l'appartenance d'un.e philosophe à une organisation, elle ne concerne donc qu'une personne et une seule organisation. Elle est plus large que la classe embodiement, qui parle elle de l'engagement professionnel. Il s'agit d'une classe temporalité (temporal entity).
 
+## Event
+Les évènements.
+
+### Propriétés
+Name, date de début, date de fin.
+
+### Relations
+Il met en relation au moins une personne et au moins un lieu géographique. Il est précisé par la classe events type. C'est une classe temporalité (temporal entity).
+
+## Events type
+Le type d'événement.
+
+### Propriétés
+Nom, définition
+
+### Relations
+Cette classe n'est en relation qu'avec la classe event, dont elle précise le type. C'est donc un seul événement qui est concerné, lui même d'un seul type. C'est une classe temporalité (temporal entity).
+
+## Person's relationship
+La relation personnelle d'une personne.
+
+### Propriétés
+Date de début, date de fin.
+
+### Relations
+Cette classe met en relation une personne avec une autre. C'est une relation qui concerne une personne. Elle est précisée par la classe person's relationship type. C'est une classe temporalité (temporal entity).
+
+## Person's relationship type
+Le type de relation personnel.
+
+### Propriétés
+Nom, définition.
+
+### Relations
+Cette classe précise le type de relation personnel. Elle peut concerner n relations personnelles, mais une relation personnel a un seul type. C'est une classe temporalité (temporal entity).
+
+## Birth
+La naissance d'une personne.
+
+### Propriétés
+Date.
+
+### Relations
+Elle met en en relation les philosophes et le lieu géographique de naissance. Elle permet aussi de préciser qui sont les parents, qui appartiennent également à la classe person. Une person a une seule naissance, une date de naissance peut concerner n personnes. C'est une classe temporalité (temporal entity).
+
+## Geographical place
+Un lieu géographique.
+
+### Propriétés
+Nom, longitude, latitude.
+
+### Relations
+Est en relation avec les classes person, organisation, philosophical doctrine et event. Elle est précisée par la classe geographical place's type. C'est une classe objet (persistent item).
+
+## Geographical place's type
+Le type de lieu géographique.
+
+### Propriétés
+Nom, définition.
+
+### Relations
+Elle précise la classe geographical place. Elle est relation uniquement avec cette dernière.
+
 
