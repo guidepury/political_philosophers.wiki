@@ -7,3 +7,7 @@ Ce projet a pour but de dresser un portrait du champ de la philosophie politique
 * [Problématique et questions de recherche](https://github.com/guidepury/political_philosophers/wiki/Problématique-et-questions-de-recherche)
 * [Catalogue d'informations](https://github.com/guidepury/political_philosophers/wiki/Catalogue-d'informations)
 * [Liste de philosophes politiques](https://github.com/guidepury/political_philosophers/wiki/Liste-de-philosophes-politiques)
+
+## Conception de la base de données
+* [Commentaire du modèle conceptuel](https://github.com/guidepury/political_philosophers.wiki.git)
+* [Modèle logique ou relationnel](https://github.com/guidepury/political_philosophers.wiki.git)
