@@ -1,6 +1,6 @@
 # Modèle logique ou relationnel
 
-Le modèle conceptuel est retranscrit sous forme logique/relationnelle :
+_Le modèle conceptuel est retranscrit sous forme logique/relationnelle :_
 
 person (pk_personne, name, definition, gender, death_date, nationality, fk_philosophical_doctrine)
 
