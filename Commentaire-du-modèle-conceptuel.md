@@ -9,7 +9,7 @@ Nom, notes, genre, origines sociales (métiers des parents), date de mort, natio
 ### Relations
 La classe person se trouve au centre du modèle conceptuel, car nous menons une réflexion prosopographique. Tout y est donc relié. Elle est en relation directe avec les classes philosophical doctrine, publication, education, membership, embodiement, event, persons relationship et birth. Elle "pointe" uniquement vers la classe philosophical doctrine ("is adept"), avec une cardinalité 1..n, une personne ayant minimum une doctrine philosophique pour être intégrée dans la réflexion, et pouvant en avoir n nombre. A l'inverse, une doctrine philosophique a minimum un.e adepte, et peut en avoir n nombre.
 
-## Publications
+## Publication
 Les principaux écrits des philosophes politiques.
 
 ### Propriétés
@@ -29,70 +29,70 @@ Nom, définition, période d'apparition (la plus précise possible). Il s'agit d
 ### Relations
 La classe philosophical doctrine est en relation avec les classes person, publication et geographical place. Elle "pointe" vers la classe geographical place avec une cardinalité 1..n ("has been developped in"). Une doctrine philosophique s'est au minimum développée dans un lieu géographique, et peut s'être développée dans n nombre. A l'inverse, un lieu géographique intégré dans la réflexion peut n'avoir aucune doctrine philosophique s'y étant développée, tout comme n nombre. La cardinalité est donc de 0..n.
 
-## Organisations
+## Organisation
 Les organisations sont les entités où, non seulement, les personnes se forment mais également par lesquelles elles sont engagées. 
 
 ### Propriétés
 Nom, définition. Il s'agit d'une classe objet (persistent item).
 
 ### Relations
-Cela permet de faire le lien entre les philosophes politiques, leur formation, leur engagement (et leur rôle), ainsi qu'avec les lieux géographiques.
+La classe organisation est en relation avec les classes embodiement, membership, education et geographical place. Elle "pointe" vers la classe geographical place avec une cardinalité 1 ("is located in"). Même s'il est envisageable qu'une organisation ait plusieurs lieux d'implantation, je vais retenir uniquement le principal. A l'inverse, un lieu géographique intégré dans la réflexion peut n'avoir aucune organisation, tout comme n nombre (0..n).
 
 ## Education
 Le cursus de formation des philosophes.
 
 ### Propriétés
-Type, date de début, date de fin.
+Type, date de début, date de fin. Il s'agit d'une classe temporalité (temporal entity).
 
 ### Relations
-Une formation concerne une seule personne, dans une organisation. C'est une classe temporalité (temporal entity).
+La classe education est reliée aux classes person et organisation. Elle "pointe" vers les deux. Pour la première, la cardinalité est 1 ("is followed by"), une formation concernant une seule personne à la fois. A l'inverse, la cardinalité est 0..n, une personne ayant pu suivre 0 formation, ou n nombre. La classe education pointe également vers la classe organisation avec une cardinalité 1 ("took place in"), car elle a pris place dans une organisation uniquement. A l'inverse, la cardinalité est 0..n, car une organisation peut n'avoir vu aucune formation listée dans réflexion prendre place en son sein, tout comme n nombre.
 
 ## Embodiement
 L'engagement d'un.e philosophe auprès d'une organisation.
 
 ### Propriétés
-Date de début, date de fin.
+Date de début, date de fin. Il s'agit d'une classe temporalité (temporal entity).
 
 ### Relations
-Un engagement concerne une seule personne, dans une organisation. Le rôle est définie par une classe distincte reliée. C'est une classe temporalité (temporal entity).
+La classe embodiement est en relation avec les classes person, organisation et role. Un engagement concerne une seule personne, dans une organisation. Ainsi, comme pour la classe education, les deux relations avec les classes person et organisation ont des cardinalité 1/0..n. De plus, il y a une relation avec la classe role, défini par une classe distincte. La classe embodiement "pointe" vers cette dernière avec une cardinalité 1 ("has the role"), un engagement ayant un seul rôle relié. A l'inverse, un rôle peut avoir au minimum un engagement (sinon il ne se trouverait pas dans la classe), tout comme n engagement reliés. La cardinalité est donc 1..n.
 
 ## Role
 Le rôle d'un.e philosophe au cours de son engagement.
 
 ### Propriétés
-Date de début, date de fin.
+Date de début, date de fin. C'est une classe temporalité (temporal entity).
 
 ### Relations
-La classe rôle est en relation uniquement avec la classe embodiement/engagement. Elle ne concerne donc également qu'un.e seul.e philosophe, auprès d'une seule organisation. Elle a pour but de préciser le changement de statut d'un.e philosophe au cours de son engagement auprès d'une organisation. Il s'agit d'une classe temporalité (temporal entity).
+La classe rôle est en relation uniquement avec la classe embodiement. Elle ne concerne qu'un seul engagement. Elle a pour but de préciser le changement de statut d'un.e philosophe au cours de son engagement auprès d'une organisation.
 
 ## Membership
 Le fait d'être membre d'une organisation.
 
 ### Propriétés
-Date de début, date de fin.
+Date de début, date de fin. C'est une classe temporalité (temporal entity).
 
 ### Relations
-La classe membership marque l'appartenance d'un.e philosophe à une organisation, elle ne concerne donc qu'une personne et une seule organisation. Elle est plus large que la classe embodiement, qui parle elle de l'engagement professionnel. Il s'agit d'une classe temporalité (temporal entity).
+La classe membership marque l'appartenance d'un.e philosophe à une organisation, elle ne concerne donc qu'une personne et une seule organisation. Elle est en relation avec les classes person et organisation. Elle est donc les cardinalités 1/0..n "pointant" vers ces dernières, comme les classes education et embodiement.
 
 ## Event
-Les évènements.
+Les évènements d'une importance que l'on pourrait qualifier de "macro-conjoncturelle". Ce ne sont pas les évènements privés vécus par les personnes. Le but est d'intégrer dans la réflexion l'influence de certains évènements vécus par les personnes sur leur pensée.
 
 ### Propriétés
-Name, date de début, date de fin.
+Nom, date de début, date de fin. C'est une classe objet (persistent item).
 
 ### Relations
-Il met en relation au moins une personne et au moins un lieu géographique. Il est précisé par la classe events type. C'est une classe temporalité (temporal entity).
+La classe event est en relation avec les classes person, geographical place et event's type. Elle "pointe" vers les trois. En ce qui concerne la relation avec la classe person, elle a pour cardinalité 1..n ("has been lived by"). Un évènement doit au minimum être vécu par une personne pour se trouver dans la réflexion, il peut aussi être vécu par n nombre. En ce qui concerne la relation avec la classe geographical place ("took place in"), la cardinalité est de type 1..n, un évènement ayant au minimum eu lieu dans un lieu géographique, au maximum dans n lieux. A l'inverse, la cardinalité est 0..n. Un lieu géographique intégré dans la réflexion peut n'avoir connu aucun des évènements pris en considération. Il peut aussi en avoir connu n nombre. Enfin, vis-à-vis de la classe event's type, la cardinalité est de 1 ("has type"), un évènement ayant un seul type. A l'inverse, un type peut concerner minimum un évènement (sinon il n'est pas intégré à la réflexion), et au maximum n nombre (1..n).
 
-## Events type
-Le type d'événement.
+## Event's type
+Précision du type d'événement.
 
 ### Propriétés
-Nom, définition
+Nom, définition. C'est une classe objet (persistent item).
 
 ### Relations
-Cette classe n'est en relation qu'avec la classe event, dont elle précise le type. C'est donc un seul événement qui est concerné, lui même d'un seul type. C'est une classe temporalité (temporal entity).
+Cette classe n'est en relation qu'avec la classe event, dont elle précise le type.
 
-## Person's relationship
+## Persons' relationship
 La relation personnelle d'une personne.
 
 ### Propriétés
