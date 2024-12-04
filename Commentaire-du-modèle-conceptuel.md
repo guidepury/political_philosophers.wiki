@@ -1,26 +1,33 @@
+Précision : Dans ce commentaire, je n'explique les relations qu'une seule fois, lorsqu'elle "pointe" vers une autre classe.
+
 ##  Person
 Tout être humain
 
 ### Propriétés
 Nom, notes, genre, origines sociales (métiers des parents), date de mort, nationalité. Il s'agit d'une classe objet (persistent item).
 
+### Relations
+La classe person se trouve au centre du modèle conceptuel, car nous menons une réflexion prosopographique. Tout y est donc relié. Elle est en relation directe avec les classes philosophical doctrine, publication, education, membership, embodiement, event, persons relationship et birth. Elle "pointe" uniquement vers la classe philosophical doctrine ("is adept"), avec une cardinalité 1..n, une personne ayant minimum une doctrine philosophique pour être intégrée dans la réflexion, et pouvant en avoir n nombre. A l'inverse, une doctrine philosophique a minimum un.e adepte, et peut en avoir n nombre.
+
 ## Publications
 Les principaux écrits des philosophes politiques.
 
 ### Propriétés
-Titre, définition, date de publication.
+Titre, définition, date de publication. Il s'agit d'une classe objet (persistent item).
 
 ### Relations
-Cela permet d'intégrer les écrits principaux des philosophes dans la réflexion. Les publications relient les classes personnes et doctrine philosophique.
+Cela permet d'intégrer les écrits principaux des philosophes dans la réflexion. La classe publication "pointe" vers les classes person et philosophical doctrine. 
+Pour la première, elle "pointe" avec une cardinalité 1 ("has been published by"), car dans un but de simplication, je considère qu'une publication a un.e auteurice principal.e, malgré le fait que la réflexion pourrait être complexifiée en s'interrogeant sur les différentes personnes ayant contribué à la publication (autres auteurices qui font par exemple le préface, imprimeur, éditeur etc.). A l'inverse, la cardinalité est 0..n, une personne ayant pu ne rien publier, tout comme publier n nombre de publications.
+Pour la seconde, elle "pointe" avec une cardinalité de 1..n ("refers to"), car une publication est minimum reliée à une doctrine philosophique pour être intégrée dans le réflexion, et peut se référer à n nombre de doctrines philosophiques. A l'inverse, la cardinalité est de 0..n, une doctrine philosophique pouvant ne pas avoir de publications s'y référant, ou n nombre.
 
 ## Philosophal doctrine
-Courants philosophiques dans lesquels peuvent être classés les philosophes politiques.
+Doctrines philosophiques dans lesquels peuvent être classés les philosophes politiques.
 
 ### Propriétés
 Nom, définition, période d'apparition (la plus précise possible). Il s'agit d'une classe objet (persistent item).
 
 ### Relations
-La _philosophical doctrine_ est pensée pour être en relation les personnes et les lieux géographiques où se sont développée les doctrine. Il peut donc y avoir n personnes adeptes d'une doctrine, qui s'est au minimum développée dans un seul lieu, mais peut en comprendre plusieurs.
+La classe philosophical doctrine est en relation avec les classes person, publication et geographical place. Elle "pointe" vers la classe geographical place avec une cardinalité 1..n ("has been developped in"). Une doctrine philosophique s'est au minimum développée dans un lieu géographique, et peut s'être développée dans n nombre. A l'inverse, un lieu géographique intégré dans la réflexion peut n'avoir aucune doctrine philosophique s'y étant développée, tout comme n nombre. La cardinalité est donc de 0..n.
 
 ## Organisations
 Les organisations sont les entités où, non seulement, les personnes se forment mais également par lesquelles elles sont engagées. 
