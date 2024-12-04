@@ -10,4 +10,4 @@ Ce projet a pour but de dresser un portrait du champ de la philosophie politique
 
 ## Conception de la base de données
 * [Commentaire du modèle conceptuel](https://github.com/guidepury/political_philosophers/wiki/Commentaire-du-mod%C3%A8le-conceptuel)
-* [Modèle logique ou relationnel](https://github.com/guidepury/political_philosophers.wiki.git)
+* [Modèle logique ou relationnel](https://github.com/guidepury/political_philosophers/wiki/Mod%C3%A8le-logique-ou-relationnel)
