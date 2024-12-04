@@ -1,10 +1,10 @@
 Précision : Dans ce commentaire, je n'explique les relations qu'une seule fois, lorsqu'elle "pointe" vers une autre classe.
 
 ##  Person
-Tout être humain
+Tout être humain.
 
 ### Propriétés
-Nom, notes, genre, origines sociales (métiers des parents), date de mort, nationalité. Il s'agit d'une classe objet (persistent item).
+Nom, notes, genre, date de mort, nationalité. Il s'agit d'une classe objet (persistent item).
 
 ### Relations
 La classe person se trouve au centre du modèle conceptuel, car nous menons une réflexion prosopographique. Tout y est donc relié. Elle est en relation directe avec les classes philosophical doctrine, publication, education, membership, embodiement, event, persons relationship et birth. Elle "pointe" uniquement vers la classe philosophical doctrine ("is adept"), avec une cardinalité 1..n, une personne ayant minimum une doctrine philosophique pour être intégrée dans la réflexion, et pouvant en avoir n nombre. A l'inverse, une doctrine philosophique a minimum un.e adepte, et peut en avoir n nombre.
@@ -21,7 +21,7 @@ Pour la première, elle "pointe" avec une cardinalité 1 ("has been published by
 Pour la seconde, elle "pointe" avec une cardinalité de 1..n ("refers to"), car une publication est minimum reliée à une doctrine philosophique pour être intégrée dans le réflexion, et peut se référer à n nombre de doctrines philosophiques. A l'inverse, la cardinalité est de 0..n, une doctrine philosophique pouvant ne pas avoir de publications s'y référant, ou n nombre.
 
 ## Philosophal doctrine
-Doctrines philosophiques dans lesquels peuvent être classés les philosophes politiques.
+Doctrines philosophiques auxquelles peuvent être rattaché.e.s les philosophes politiques.
 
 ### Propriétés
 Nom, définition, période d'apparition (la plus précise possible). Il s'agit d'une classe objet (persistent item).
@@ -93,46 +93,48 @@ Nom, définition. C'est une classe objet (persistent item).
 Cette classe n'est en relation qu'avec la classe event, dont elle précise le type.
 
 ## Persons' relationship
-La relation personnelle d'une personne.
+Les relations personnelles entre les personnes.
 
 ### Propriétés
-Date de début, date de fin.
+Date de début, date de fin. Il s'agit d'une classe temporalité (temporal entity).
 
 ### Relations
-Cette classe met en relation une personne avec une autre. C'est une relation qui concerne une personne. Elle est précisée par la classe person's relationship type. C'est une classe temporalité (temporal entity).
+La classe persons' relationship est en relation avec les classes person et persons' relationship type. 
+La relation avec la classe person se divise en deux. Une relation personnel a en effet deux acteurices, ce qu'il faut illustrer dans le modèle conceptuel. Ainsi, une relation personnel a pour cible une certaine personne, et comme source une autre. Dans un cas comme dans l'autre, la cardinalité est de 1. Une relation personnelle a une seule personne pour cible et une seule personne comme source. A l'inverse, la cardinalité est dans les deux cas 0..n. Une personne peut être la cible d'aucune relation personnelle prise en compte dans la réflexion et n'être la source d'aucune autre. Par contre, elle peut être la source ou la cible de n relations personnelles.
+La relation avec la classe persons' relationship type a une cardinalité de 1 ("has type"), une relation personnelle ayant un seul type. A l'inverse, un type de relation personnelle concerne minimum une relation (sinon il ne serait pas pris en compte) et maximum n relations. Cela donne 1..n.
 
 ## Person's relationship type
 Le type de relation personnel.
 
 ### Propriétés
-Nom, définition.
+Nom, définition. C'est une classe objet (persistent item).
 
 ### Relations
-Cette classe précise le type de relation personnel. Elle peut concerner n relations personnelles, mais une relation personnel a un seul type. C'est une classe temporalité (temporal entity).
+Cette classe précise le type de relation personnelle. Elle n'est relation qu'avec cette classe.
 
 ## Birth
 La naissance d'une personne.
 
 ### Propriétés
-Date.
+Date. C'est une classe objet (persistent item).
 
 ### Relations
-Elle met en en relation les philosophes et le lieu géographique de naissance. Elle permet aussi de préciser qui sont les parents, qui appartiennent également à la classe person. Une person a une seule naissance, une date de naissance peut concerner n personnes. C'est une classe temporalité (temporal entity).
+La classe birth est en relation avec les classes person et geographical place. La première relation se divise en trois, afin de mettre en lumière l'origine sociale des philosophes au travers de leurs parents. Ainsi, deux "sous-relations" sont "from mother" et "from father". Elles ont pour cardinalité 1, car il y a une mère et un père. A l'inverse, la cardinalité est 0..n, car une personne listée peut n'avoir donné naissance à aucune autre, ou à n personnes. La troisième relation a une cardinalité de 1..n, car une date de naissance concerne moins une personne, mais peut en concerner n nombre. Enfin, la classe birth "pointe" sur la classe geographical place, avec une cardinalité de 1 ("took place in"). Elle a eu lieu dans un seul endroit. A l'inverse, un lieu géographique peut avoir concerné 0 naissance, ou n naissances. Cela donne 0..n.
 
 ## Geographical place
 Un lieu géographique.
 
 ### Propriétés
-Nom, longitude, latitude.
+Nom, longitude, latitude. C'est une classe objet (persistent item).
 
 ### Relations
-Est en relation avec les classes person, organisation, philosophical doctrine et event. Elle est précisée par la classe geographical place's type. C'est une classe objet (persistent item).
+La classe geographical place est en relation avec les classes person, organisation, philosophical doctrine, event et geographical place's type. Elle ne "pointe" que sur la classe geographical place's type, qui sert à la préciser. Ainsi, la cardinalité est de 1, car un lieu géographique a un seul type. A l'inverse, un type de lieu géographique peut concerner au minimum un lieu (sinon il ne serait pas pris en compte) ou n lieu. Cela donne 1..n.
 
 ## Geographical place's type
 Le type de lieu géographique.
 
 ### Propriétés
-Nom, définition.
+Nom, définition. C'est une classe objet (persistent item).
 
 ### Relations
 Elle précise la classe geographical place. Elle est relation uniquement avec cette dernière.
