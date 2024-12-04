@@ -18,7 +18,7 @@ embodiement (pk_embodiement, begin_date, end_date, fk_person, fk_organisation, f
 
 role (pk_role, begin_date, end_date)
 
-event (pk_role, name, begin_date, end_date, fk_person, fk_geographical_place, fk_events_type)
+event (pk_event, name, begin_date, end_date, fk_person, fk_geographical_place, fk_events_type)
 
 events_type (pk_events_type, name, definition)
 
