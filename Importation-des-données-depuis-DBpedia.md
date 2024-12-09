@@ -1,4 +1,4 @@
-Avec la requête suivante, j'obtiens une liste de 236 philosophes politiques, né.e.s après 1801 :
+Avec la requête SPARQL suivante, j'obtiens une liste de 236 philosophes politiques, né.e.s après 1801 :
 
     PREFIX dbr: <http://dbpedia.org/resource/>
     PREFIX dbp: <http://dbpedia.org/property/>
