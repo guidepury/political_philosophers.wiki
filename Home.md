@@ -14,3 +14,4 @@ Ce projet a pour but de dresser un portrait du champ de la philosophie politique
 
 ## Récupération et analyse des données préexistantes
 * [Importation des données depuis DBpedia](https://github.com/guidepury/political_philosophers/wiki/Importation-des-donn%C3%A9es-depuis-DBpedia)
+* [Requêtes SQL](https://github.com/guidepury/political_philosophers/wiki/Requ%C3%AAtes-SQL)
