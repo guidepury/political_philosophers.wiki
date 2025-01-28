@@ -19,3 +19,5 @@ Avec la requête SPARQL suivante, j'obtiens une liste de 236 philosophes politiq
     FILTER ( (?birthYear >= 1800   )  && LANG(?label) = 'en') 
         }
     ORDER BY ?person
+
+Voici la liste ainsi obtenue au [format CSV](https://github.com/guidepury/political_philosophers/blob/main/liste_dbpedia_political_philosophers.csv).
